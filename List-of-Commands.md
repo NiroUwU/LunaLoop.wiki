@@ -5,7 +5,7 @@ This is a list of all commands in LunaLoop with their respective usage.
 General commands used for chatting.
 
 ### echo
-Usage: echo [string]
+`Usage: echo [string]`
 
 Sends an embeded message containing the inputted string.
 
