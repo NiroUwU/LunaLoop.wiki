@@ -1,5 +1,5 @@
 # Contents
 
-+ Command List and Usage
++ (Command List and Usage)[List-of-Commands]
 
-+ Soon™
++ Soon™ 
