@@ -45,6 +45,7 @@ Transfer a specified amount (positive integer) to another user. You are required
 
 
 ## Math
+Force the bot to do its math homework and give you a solution to your specified request.
 
 ### checklove
 `Usage: checklove [@User] [@User]`
@@ -83,6 +84,7 @@ Randomly returns 'yes', 'no' or 'maybe' as a response to user-provided string.
 
 
 ## Social
+Commands useful for performing social interactions with other users or the bot.
 
 ### boop
 `Usage: boop [@User]`
@@ -120,13 +122,30 @@ Rock Paper Scissors! Play rps against the bot. You pick your play by reacting to
 Sends a gif containing a slap directed at a specified user.
 
 
-
-
 ## Technical
+A set of commands that display helpful or technical information about the bot.
 
+### apple
+`Usage: apple`
 
+Responds with a prompt prompting the user to react with an apple emoji. Used for testing the Emoji-Reaction code.
 
+### changelog
+`Usage: changelog [string] ; changelog`
 
+Displays the changelog of a specific bot version. If none is provided the bot will display the current version's changelog.
 
+### help
+`Usage: help`
 
+Provides a message with all commands and a short description about their actions.
 
+### info
+`Usage: info`
+
+Displays some general bot information, as well as some links (Discord invite Link and GitHub Repository Link).
+
+### neofetch
+`Usage: neofetch`
+
+Executes the 'neofetch' command on the hosting system and returns it as a message (warning: massive nerd stuff).
